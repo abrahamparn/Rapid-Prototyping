@@ -1,0 +1,21 @@
+{
+  "name": "rapid-prototyping",
+  "version": "1.0.0",
+  "description": "scaffolding",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd front-end && npm run dev",
+    "dev:backend": "cd back-end && npm run dev",
+    "install:all": "npm install && cd front-end && npm install && cd back-end && npm install",
+    "db:generate": "cd back-end && npm run db:generate",
+    "db:migrate": "cd back-end && npm run db:migrate",
+    "db:studio": "cd back-end && npm run db:studio"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
